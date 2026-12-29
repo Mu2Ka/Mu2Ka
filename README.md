@@ -62,7 +62,8 @@ Student of the Faculty of Mechanics and Mathematics, Applied Mathematics and Com
 ---
 
 ## Projects  
-- **[Bitcoin Realized Volatility Forecasting](https://github.com/Mu2Ka/LSTM-Forecast_of-realized-Bitcoin-Volatility)** - прогнозирование 24-часовой реализованной волатильности Bitcoin по часовым рыночным данным с сравнением LSTM, RNN, GRU и AutoETS.
+- **[Avito Ranking](https://github.com/Mu2Ka/avito_classic_ml_rank)** — двухэтапная система ранжирования объявлений Avito по поисковым запросам с использованием CatBoostRanker, CatBoostRegressor и Cross-Encoder. Более 90 признаков, метрика NDCG@10 — 0.3022.
 - **[Home Credit Default Risk](https://github.com/Mu2Ka/Credit-Default-Risk-mu2ka)** - ML-проект для оценки вероятности кредитного дефолта с feature engineering,агрегированием 8 источников данных, LightGBM и оптимизацией гиперпараметров через Optuna.
 - **[OZON_TECH_2026](https://github.com/Mu2Ka/OZON_TECH_2026)** - Репозиторий с экспериментами по задаче Ozon Tech E-CUP 2026. Нужно было предсказать, сколько денег пользователь принесет в следующие 30 дней, опираясь на историю поиска, корзин и заказов. Метрика — RMSLE.
-- **[Iris ML API](https://github.com/Mu2Ka/Example-project-using-Docker-Kubernetes-and-MLflow)** - ML-проект с обучением модели, трекингом в MLflow и контейнеризированным API на Docker и Kubernetes.
+- **[Avito Ranking](https://github.com/Mu2Ka/avito_classic_ml_rank)** — двухэтапная система ранжирования объявлений Avito по поисковым запросам с использованием CatBoostRanker, CatBoostRegressor и Cross-Encoder. Более 90 признаков, метрика NDCG@10 — 0.3022.
+- **[Bitcoin Realized Volatility Forecasting](https://github.com/Mu2Ka/LSTM-Forecast_of-realized-Bitcoin-Volatility)** - прогнозирование 24-часовой реализованной волатильности Bitcoin по часовым рыночным данным с сравнением LSTM, RNN, GRU и AutoETS.
